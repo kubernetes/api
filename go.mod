@@ -8,7 +8,7 @@ godebug default=go1.27
 
 require (
 	github.com/google/go-cmp v0.7.0
-	k8s.io/apimachinery v0.0.0-20261216213845-79e0e1c7dde8
+	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
 	k8s.io/klog/v2 v2.140.0
 )
 
